@@ -1,0 +1,8 @@
+Requirements:
+
+1. the program must be able to understand server logs with its timestamp, log level and message.
+2. User should be able to search log entries via log level.
+3. user can search by keyword.
+4. it must be able to find out most common error.
+5. must provide first and last log.
+6. Display summary.
