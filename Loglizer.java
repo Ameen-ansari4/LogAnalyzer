@@ -117,7 +117,7 @@ public class Loglizer{
         System.out.print("Search : ");
         keyword = sc.nextLine();
 
-        if(keyword == "") return;
+        if(keyword.trim().equals("")) return;
         for(Entry ent: logs){
             if(ent.message.toLowerCase().contains(keyword.toLowerCase())){
                 System.out.println(ent);
